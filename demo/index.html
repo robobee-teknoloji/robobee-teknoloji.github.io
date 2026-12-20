@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#231046"><meta name="description" content="RoboBee ile oyun kodlama ve yapay zekâ robotik atölyelerini keşfedin, bireysel demo görüşmenizi planlayın.">
+<title>RoboBee — Gelecek Parmak Ucunda</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i>✦</i><i>✳</i><i>⌘</i><i>✧</i><i>{ }</i><i>✦</i><i>▱</i><i>✳</i></div>
+<header class="top"><a href="./" class="brand" aria-label="RoboBee ana sayfa"><img src="brand-bee.png" alt=""><div><span>Robo<span class="yellow">Bee</span></span><small>Gelecek Parmak Ucunda</small></div></a><div class="header-actions"><span class="preview-label">Kayıt önizlemesi</span><button class="topLink" id="courseTop">Atölyelerimiz</button></div></header>
+<main class="shell">
+<section class="mission" id="mission">
+<div class="progress-wrap"><ol class="progress" id="progress" aria-label="Kayıt aşamaları"></ol><span class="step-count" id="stepCount">1 / 4</span></div>
+<div class="hero-grid">
+<aside class="side">
+<div class="side-copy"><span class="hello">MERHABA, MİNİK MUCİT!</span><h1>Geleceği<br><span class="gold">sen kodla.</span></h1><p>Hayal et, keşfet ve kendi dünyanı üret. RoboBee ile kodlama maceran başlıyor.</p></div>
+<div class="mascot-wrap"><span class="orbit orbit1"></span><span class="orbit orbit2"></span><span class="floating f1">✦</span><span class="floating f2">⚡</span><span class="floating f3">✧</span><img class="mascot" src="brand-bee.png" alt="RoboBee arı maskotu"></div>
+<div class="side-note"><span class="spark">✨</span><p id="sideHint">Sana uygun atölyeyi birlikte keşfedelim!</p></div>
+</aside>
+<div class="wizard" id="wizard" aria-live="polite"></div>
+</div>
+</section>
+<section class="learn" id="learn">
+<button class="learn-toggle" id="learnToggle" aria-expanded="false" aria-controls="courses"><span class="learn-icon">🎮</span><span><strong>Derslerimiz hakkında bilgi almak ister misiniz?</strong><small>İki farklı atölye, sayısız keşif!</small></span><span class="chevron">＋</span></button>
+<div id="courses" hidden>
+<div class="course-intro"><h2>Çocuğunuz için en uygun atölyeyi seçin</h2><p>Canlı online eğitim · Maksimum 6 kişilik özel gruplar</p></div>
+<div class="plans-grid">
+<article class="course game">
+  <div class="plan-hero">
+    <img class="plan-photo" src="coding.webp" alt="Scratch ile oyun tasarlayan öğrenci">
+    <div class="plan-heading">
+      <span class="plan-age">6–16 yaş</span>
+      <h3>Yapay Zekâ ile Oyun Atölyesi</h3>
+      <p>Scratch ve PictoBlox ile kendi oyununu tasarla.</p>
+    </div>
+  </div>
+  <div class="plan-main">
+    <ul class="plan-features">
+      <li>20 ders · 40–45 dakikalık canlı online dersler</li>
+      <li>Maksimum 6 kişilik özel gruplar</li>
+      <li>İlk 8 hafta Scratch ile oyun kodlama</li>
+      <li>Sonraki 12 hafta yapay zekâ ile oyun tasarlama</li>
+      <li>Bilgisayar veya tablet ile katılım</li>
+      <li>Okuma-yazma becerisi gereklidir</li>
+    </ul>
+    <div class="plan-bottom">
+      <div class="monthly"><span>Aylık eğitim ücreti</span><div><strong>4.500 ₺</strong><span>/ay</span></div></div>
+      <button class="primary book-again" type="button">Ücretsiz demo görüşmesi planla</button>
+      <button class="plan-detail-toggle" type="button" aria-expanded="false" aria-controls="gameContent">Ders içeriğini keşfet <span class="expand" aria-hidden="true">＋</span></button>
+    </div>
+  </div>
+  <div class="course-content" id="gameContent" hidden>
+    <div class="timeline"><div><b>1–8. hafta</b><h4>Scratch ile oyun kodlama</h4><p>Kendi karakterlerini hareket ettir, kurallar oluştur ve etkileşimli oyunlar tasarla.</p></div><div><b>9–20. hafta</b><h4>Yapay zekâ ile oyun üret</h4><p>PictoBlox ve Scratch yapay zekâ eklentileriyle algılama, akıllı oyunlar ve etkileşimli etkinlikler geliştir.</p></div></div>
+    <div class="tool-detail"><img src="coding.webp" alt="Renkli bloklarla kodlama ve oyun projesi"><div><h4>Scratch ile hayal et!</h4><p>Renkli, yapboz gibi birleşen kod bloklarıyla kendi oyunlarını ve hikâyelerini oluşturabileceğin eğlenceli bir programlama ortamı.</p></div></div>
+    <div class="tool-detail"><img src="ai.webp" alt="Yapay zekâ ile etkileşimli kodlama projesi"><div><h4>PictoBlox ile akıllı oyunlar!</h4><p>Blok tabanlı kodlama ile kamera, yüz, nesne ve hareket algılama gibi yapay zekâ özelliklerini projelerine katabilirsin.</p></div></div>
+  </div>
+</article>
+<article class="course robot">
+  <div class="plan-hero">
+    <img class="plan-photo" src="arduino.webp" alt="Arduino kartı ve robotik araç">
+    <div class="plan-heading">
+      <span class="plan-age">8–17 yaş</span>
+      <h3>Yapay Zekâ ile Arduino Robotik Atölyesi</h3>
+      <p>Arduino ve yapay zekâ ile robotunu hayata geçir.</p>
+    </div>
+  </div>
+  <div class="plan-main">
+    <ul class="plan-features">
+      <li>20 ders · 60 dakikalık canlı online dersler</li>
+      <li>Maksimum 6 kişilik özel gruplar</li>
+      <li>Arduino ile devre ve robotik projeleri</li>
+      <li>Yapay zekâ ile etkileşimli robotlar</li>
+      <li>Eğitim materyalleri evinize gönderilir</li>
+      <li>Materyaller için ekstra ödeme alınmaz</li>
+    </ul>
+    <div class="plan-bottom">
+      <div class="monthly"><span>Aylık eğitim ücreti</span><div><strong>6.000 ₺</strong><span>/ay</span></div></div>
+      <button class="primary book-again" type="button">Ücretsiz demo görüşmesi planla</button>
+      <button class="plan-detail-toggle" type="button" aria-expanded="false" aria-controls="robotContent">Ders içeriğini keşfet <span class="expand" aria-hidden="true">＋</span></button>
+    </div>
+  </div>
+  <div class="course-content" id="robotContent" hidden>
+    <div class="tool-detail"><img src="arduino.webp" alt="Arduino kartı ve elektronik bileşenlerle robotik proje"><div><h4>Arduino ile gerçek dünyayı kodla!</h4><p>Sensörler, ışıklar, motorlar ve elektronik bileşenlerle çalışan kendi devrelerini ve robotik projelerini oluştur.</p></div></div>
+    <div class="tool-detail"><img src="ai.webp" alt="Yapay zekâ uygulamalarını keşfetme"><div><h4>Robotuna yapay zekâ kat!</h4><p>Algılama ve karar verme mantığını keşfet; yapay zekâ ile etkileşimli robotik projeler tasarla.</p></div></div>
+    <p class="requirement">📦 Eğitim materyalleri evinize gönderilir. Ekstra ücret alınmaz.</p>
+  </div>
+</article>
+</div>
+</div>
+</section>
+<section class="benefits-section" id="benefits" aria-labelledby="benefitsHeading">
+  <div class="section-heading benefits-heading">
+    <h2 id="benefitsHeading">Bir dersten çok daha fazlası!</h2>
+    <p>Çocuklar geleceğin becerilerini keşfederken eğlenir, üretir ve öğrenir.</p>
+  </div>
+  <div class="benefits-grid">
+<article class="benefit-card peach"><span class="benefit-icon" aria-hidden="true">💡</span><div><h3>Mantık ve problem çözme</h3><p>Problemleri adım adım çözmeyi, farklı yollar denemeyi öğrenir.</p></div></article>
+<article class="benefit-card lilac"><span class="benefit-icon" aria-hidden="true">🎮</span><div><h3>Oyundan üretime</h3><p>Sadece oyun oynamak yerine kendi oyunlarını tasarlar.</p></div></article>
+<article class="benefit-card blue"><span class="benefit-icon" aria-hidden="true">🤖</span><div><h3>Yapay zekâyı keşfetme</h3><p>Akıllı teknolojilerin nasıl çalıştığını kendi projelerinde deneyimler.</p></div></article>
+<article class="benefit-card pink"><span class="benefit-icon" aria-hidden="true">🎨</span><div><h3>Yaratıcılık ve hayal gücü</h3><p>Kendi karakterlerini, dünyalarını ve çözümlerini geliştirir.</p></div></article>
+<article class="benefit-card mint"><span class="benefit-icon" aria-hidden="true">🧩</span><div><h3>Bağımsız öğrenme</h3><p>Kodlarını kendi başına yazar, hatalarını fark eder ve düzeltir.</p></div></article>
+<article class="benefit-card yellow"><span class="benefit-icon" aria-hidden="true">🚀</span><div><h3>Özgüven ve ekip çalışması</h3><p>Projelerini paylaşarak iletişim ve iş birliği pratiği yapar.</p></div></article>
+</div></section>
+<section class="feedback-section" id="feedback" aria-labelledby="feedbackHeading">
+  <div class="section-heading"><h2 id="feedbackHeading">Velilerimiz ne diyor? <span class="glowing-gold">Kulak ver!</span></h2><p>RoboBee için Google’da paylaşılan deneyimler.</p><a class="google-source" href="https://www.google.com/search?client=ms-android-xiaomi-terr1-rso2&amp;hs=JKYW&amp;q=robobee+kar%C5%9F%C4%B1yaka+yorumlar%C4%B1&amp;si=AE1YtOqiKPb2pdLXAi8quZ9vbH4aVq_aX8-3H9iFBLpRNK95cy6oRAA6rL7R0ej6pH9pTgJBg67vjknvGqcsOb3LukN8Dek8LGI-IxxJ9A9f60rtOw9YSR7QrH-Jb2yJAlHgWmumFqh2-P5Hfsam5ednGkbz8XyoQQ%3D%3D" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★★★★★</span><strong>5,0 / 5</strong><span>20 Google değerlendirmesini incele</span></a></div>
+  <div class="carousel-controls"><p>Veli yorumlarını kaydırarak keşfedin</p><div><button type="button" class="carousel-btn" data-track="reviewTrack" data-direction="-1" aria-label="Önceki yorumlar">Önceki</button><button type="button" class="carousel-btn" data-track="reviewTrack" data-direction="1" aria-label="Sonraki yorumlar">Sonraki</button></div></div>
+  <div class="review-track scroll-track" id="reviewTrack" tabindex="0" role="region" aria-label="Kaydırılabilir veli yorumları ve değerlendirmeleri">
+<article class="review-card"><div class="review-top"><div class="avatar green" aria-hidden="true">G</div><div><h3>Gülümser B.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Kızının ders gününü merak ve heyecanla beklediğini, Emre öğretmenin her çocukla ayrı ayrı ilgilendiğini belirtiyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar pink" aria-hidden="true">Ö</div><div><h3>Özlem Ç.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Öğretmenlerin özverili ve çözüm odaklı yaklaşımını değerli buluyor. Oğlunun derslerde sıkılmadan, keyif alarak öğrendiğini anlatıyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar lavender" aria-hidden="true">K</div><div><h3>Kübra G.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Öğretmenlerin ilgili ve güler yüzlü olmasından, sorularına ayrıntılı yanıt vermelerinden ve oğlunun gelişimine katkılarından memnun.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar orange" aria-hidden="true">E</div><div><h3>Ekaterina A.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Çocuğunun Scratch kursunu tamamladıktan sonra derslerden memnun kaldığını; eğitmenlerin profesyonelliğini ve online eğitim kalitesini beğendiğini söylüyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar blue" aria-hidden="true">Z</div><div><h3>Zehra A. G.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Deneyap üçüncü aşama hazırlığı için RoboBee’yi seçtiklerini, öğretmenlerin ilgisinden ve desteğinden memnun kaldıklarını paylaşıyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar pink" aria-hidden="true">H</div><div><h3>Hacegan K.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>3D tasarım derslerinde çocukların düzeyine uygun anlatım ve bilgisayarı üretken biçimde kullanmayı öğrenmelerini özellikle beğeniyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar green" aria-hidden="true">B</div><div><h3>Betu U.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Oğlunun derslerinden mutlu olduğunu, öğretmenlerini sevdiğini ve bir sonraki dersini sabırsızlıkla beklediğini söylüyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar gold" aria-hidden="true">Y</div><div><h3>Yuşa Ö.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Yaklaşık bir yıllık eğitim sürecinde oğlunun Arduino, Tinkercad ve Python alanlarında gelişim gösterdiğini; planlı eğitimi tavsiye ettiğini belirtiyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar lavender" aria-hidden="true">M</div><div><h3>Melike Ş.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Eğitimin bilinçli ve sağlam adımlarla ilerlemesinden çok memnun kalmış.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar blue" aria-hidden="true">A</div><div><h3>Aybars Ege Y.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Dersleri oğlu için hem eğlenceli hem öğretici buluyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar orange" aria-hidden="true">Y</div><div><h3>Yasemin A.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Eğitim olanağı ve öğretmenlerin emekleri için teşekkür ediyor; süreçten oldukça memnun kaldıklarını belirtiyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar gold" aria-hidden="true">M</div><div><h3>Muammer A.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><p>Bu değerlendirmede öğrenci, öğretmenine ve ders arkadaşlarına teşekkür ediyor.</p><small>Google yorumu · Özet</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar green" aria-hidden="true">F</div><div><h3>Funda C.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar pink" aria-hidden="true">C</div><div><h3>Canan</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar lavender" aria-hidden="true">F</div><div><h3>Faik Mirza K.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar blue" aria-hidden="true">E</div><div><h3>Ezgi Ö.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar gold" aria-hidden="true">L</div><div><h3>Lütfiye E.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar orange" aria-hidden="true">O</div><div><h3>Oktay E.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+<article class="review-card"><div class="review-top"><div class="avatar green" aria-hidden="true">M</div><div><h3>Mahmut D.</h3><div class="review-stars" aria-label="5 yıldız">★★★★★</div></div></div><div class="rating-only"><strong>5,0 / 5</strong><span>Yazılı yorum eklenmemiş.</span></div><small>Google değerlendirmesi</small></article>
+</div>
+</section>
+<section class="video-section" id="videos" aria-labelledby="videoHeading">
+  <div class="section-heading"><h2 id="videoHeading">Bizi neden <span class="glowing-gold">tercih ediyorlar?</span></h2><p>Velilerimiz ve öğrencilerimiz RoboBee deneyimlerini anlatıyor.</p></div>
+  <div class="carousel-controls video-controls"><p>Videoyu seçin ve izleyin</p><div><button type="button" class="carousel-btn" data-track="videoTrack" data-direction="-1" aria-label="Önceki videolar">Önceki</button><button type="button" class="carousel-btn" data-track="videoTrack" data-direction="1" aria-label="Sonraki videolar">Sonraki</button></div></div>
+  <div class="video-track scroll-track" id="videoTrack" tabindex="0" role="region" aria-label="Kaydırılabilir memnuniyet videoları">
+<article class="video-card"><video controls playsinline preload="none" poster="veli-video-1.webp" aria-label="RoboBee deneyimi videosu 1"><source src="veli-video-1.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><div class="video-caption"><strong>RoboBee deneyimi</strong><span>0:47</span></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="veli-video-2.webp" aria-label="RoboBee deneyimi videosu 2"><source src="veli-video-2.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><div class="video-caption"><strong>RoboBee deneyimi</strong><span>0:25</span></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="veli-video-3.webp" aria-label="RoboBee deneyimi videosu 3"><source src="veli-video-3.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><div class="video-caption"><strong>RoboBee deneyimi</strong><span>1:01</span></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="veli-video-4.webp" aria-label="RoboBee deneyimi videosu 4"><source src="veli-video-4.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><div class="video-caption"><strong>RoboBee deneyimi</strong><span>0:35</span></div></article>
+<article class="video-card"><video controls playsinline preload="none" poster="veli-video-5.webp" aria-label="RoboBee deneyimi videosu 5"><source src="veli-video-5.mp4" type="video/mp4">Tarayıcınız video oynatmayı desteklemiyor.</video><div class="video-caption"><strong>RoboBee deneyimi</strong><span>0:31</span></div></article>
+</div></section>
+<footer>© RoboBee · Gelecek Parmak Ucunda <span>Canlı online teknoloji eğitimleri</span></footer>
+</main>
+</body></html>
